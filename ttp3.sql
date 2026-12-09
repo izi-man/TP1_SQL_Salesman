@@ -348,3 +348,8 @@ VALUES
 (4, 'Commandes supérieures à 1000 euros');
 
 #14
+DELETE commande_ligne
+FROM commande_ligne
+JOIN commande
+    ON commande_ligne.commande_id = commande.id
+WHERE commande.date_achat < '2019-02-01';
